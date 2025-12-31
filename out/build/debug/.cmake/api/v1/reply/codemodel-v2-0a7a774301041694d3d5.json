@@ -1,0 +1,94 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "AnalyzeClient",
+					"jsonFile" : "directory-AnalyzeClient-Debug-8b4967f88920b10e41e4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "AnalyzeClient",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "AnalyzeClient",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "AnalyzeClient::@aaf56635f9aeebdd1c43",
+					"jsonFile" : "target-AnalyzeClient-Debug-e833aa9a7196b5ee3f67.json",
+					"name" : "AnalyzeClient",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "AnalyzeClient_autogen::@aaf56635f9aeebdd1c43",
+					"jsonFile" : "target-AnalyzeClient_autogen-Debug-9f8c051d4362950b50ed.json",
+					"name" : "AnalyzeClient_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "AnalyzeClient_autogen_timestamp_deps::@aaf56635f9aeebdd1c43",
+					"jsonFile" : "target-AnalyzeClient_autogen_timestamp_deps-Debug-bc74444d3b2665341426.json",
+					"name" : "AnalyzeClient_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/justi/source/repos/AnalyzeClient/out/build/debug",
+		"source" : "C:/Users/justi/source/repos/AnalyzeClient"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

@@ -1,0 +1,31 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"AnalyzeClient/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "AnalyzeClient_autogen_timestamp_deps::@aaf56635f9aeebdd1c43",
+	"isGeneratorProvided" : true,
+	"name" : "AnalyzeClient_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "AnalyzeClient",
+		"source" : "AnalyzeClient"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

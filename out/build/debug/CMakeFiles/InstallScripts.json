@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/justi/source/repos/AnalyzeClient/out/build/debug/cmake_install.cmake",
+		"C:/Users/justi/source/repos/AnalyzeClient/out/build/debug/AnalyzeClient/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
