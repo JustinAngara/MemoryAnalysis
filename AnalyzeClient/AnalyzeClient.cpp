@@ -14,7 +14,7 @@ AnalyzeClient::AnalyzeClient(QWidget* parent) : QMainWindow(parent)
 
     layout->addWidget(new QLabel("Process Name:"));
     m_processInput = new QLineEdit(this);
-    m_processInput->setText("spotify.exe");
+    m_processInput->setText("csgo.exe");
     layout->addWidget(m_processInput);
 
     layout->addWidget(new QLabel("Value to Search:"));
@@ -33,13 +33,13 @@ AnalyzeClient::AnalyzeClient(QWidget* parent) : QMainWindow(parent)
 
     setCentralWidget(central);
 
-    // Pass the UI elements to Memory
     m_memory->setUIElements(m_processInput, m_valueInput, m_firstScanBtn,
         m_nextScanBtn, m_resultsList);
 
-    // Fixed connect syntax
     connect(m_firstScanBtn, &QPushButton::clicked, m_memory, &Memory::onFirstScan);
     connect(m_nextScanBtn, &QPushButton::clicked, m_memory, &Memory::onNextScan);
+
+    
 }
 
 
